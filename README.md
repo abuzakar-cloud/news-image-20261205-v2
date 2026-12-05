@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/c/news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/abuzakar-cloud/news-image-20261205/rank.svg)](https://make.fun/c/news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/abuzakar-cloud/news-image-20261205/reward.svg)](https://make.fun/c/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/abuzakar-cloud/news-image-20261205-v2/rank.svg)](https://make.fun/c/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/abuzakar-cloud/news-image-20261205-v2/reward.svg)](https://make.fun/c/news-image-20261205)
 
 # The World Today — Saturday, 5 December 2026 (v2)
 
